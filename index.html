@@ -96,8 +96,8 @@ const S=[
  ["Corner bakery","Two floors, stocked display windows, flower boxes, cafe seating and a cupcake on the roof.","70,922 triangles, 76 parts",["firin1","firin2","firin3"]],
  ["Boutique lobby","Arch shelves, channel sofa, vanity, wall art, clothing rail and winner podium.","58,050 triangles, 80 parts",["lobi1","lobi2","lobi3"]]]],
 ["vehicles","Vehicles","Realistic and stylized cars, with the wheels separate from the body.",0,[
- ["Nineties sport coupe","Twin headlights, panel gaps, badges, wipers and twin spoke rims.","77,948 triangles in 53 parts, each under 20,000",["spo_a","spo_b","spo_c","spo_d"]],
- ["Offroader","Roof rack with bags, light bar, snorkel, bull bar, spare wheel and chunky tires.","86,928 triangles in 54 parts, each under 20,000",["off_a","off_b","off_c","off_d"]],
+ ["Nineties sport coupe","Twin headlights, panel gaps, a low roofline, wipers, twin spoke rims and an interior you can see through the glass.","77,962 triangles in 53 parts, each under 20,000",["spo_a","spo_b","spo_c","spo_d"],"The scenery is only for the pictures and is not in the triangle count."],
+ ["Offroader","Roof rack with bags, light bar, snorkel, bull bar, spare wheel and chunky tires.","86,928 triangles in 54 parts, each under 20,000",["off_a","off_b","off_c","off_d"],"The scenery is only for the pictures and is not in the triangle count."],
  ["Car pack","Sports coupe, pickup with light bar, and an ice cream van with a serving hatch.","39,428 triangles for all 3",["araba1","araba2","araba4","araba3"]],
  ["Hover car","Doors that swing up, two seats, dashboard and four thruster pods. No textures needed.","17,428 triangles, 61 parts",["av1","av2","av3"]]]],
 ["items","Items and weapons","Shapes that still read when they are tiny on screen.",0,[
@@ -113,9 +113,9 @@ const S=[
 ["outdoor","Realistic props","Worn paint, metal, wood and stone, with the bolts, hoses and joints modeled.",0,[
  ["Street and gas station set","Fuel pump, vending machine, fire hydrant, dumpster, oil drums, road barrier and cones.","45,100 triangles for the set",["str_b","str_a","str_c","str_d"]],
  ["Throne room set","Carved throne, fire bowls, wall torches, spear and a battered shield.","14,444 to 39,124 triangles each",["tah1","tah2","tah3"],"Made for my own clan, Baba Ancestry."],
- ["Wooden playground","Balance beam, rope bridge, rings and stepping logs.","25,498 triangles",["park1","park2","park3"]],
- ["Security gates","Double gate, sliding gate and keypad gate. All of them open.","23,244 triangles for all 3",["kapi1","kapi2","kapi3"]],
- ["Street lamp","LED head and bolted base.","4,516 triangles",["lamba1","lamba2","lamba3"]],
+ ["Wooden playground","Balance beam, rope bridge, rings and stepping logs.","25,498 triangles",["park1","park2","park3"],"The scenery is only for the pictures and is not in the triangle count."],
+ ["Security gates","Double gate, sliding gate and keypad gate. All of them open.","23,244 triangles for all 3",["kapi1","kapi2","kapi3"],"The scenery is only for the pictures and is not in the triangle count."],
+ ["Street lamp","LED head and bolted base.","4,516 triangles",["lamba1","lamba2","lamba3"],"Shown with the park bench below. The street around them is only for the picture."],
  ["Park bench","Curved seat made of thin wooden slats.","7,332 triangles",["bank1","bank2","bank3"]]]]];
 const SYS=`<div class="sys"><div><h3>Index and offline pay</h3><p>A collection book with rewards, and coins that add up while players are away, built with teammates for a team game.</p></div><div><h3>Day and night</h3><p>Shared server time that drives the sky, lamps, sounds and the clock on screen.</p></div><div><h3>Clan tools</h3><p>Group rank doors, staff panel, weapon giving for one life or for good, and a council table map.</p></div><div><h3>Boss fights and events</h3><p>Shared bosses, server luck, lucky blocks and mutation rain, built with teammates for a team game.</p></div><div><h3>Trading and progress</h3><p>Player trading, gifts, daily rewards, playtime rewards and rebirths, built with teammates for a team game.</p></div><div><h3>Safe saving</h3><p>Versioned player data, so an update does not wipe what players earned.</p></div></div><div class="code"><h3>Code sample</h3><p>A roll with a pity system, written as a short example. Runs on the server, so players cannot change their odds.</p><pre tabindex="0"><i>-- Weighted roll. The rarest rule that is due sets the lowest tier you can get.</i>
 <b>local</b> PITY = {
