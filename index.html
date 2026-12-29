@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>TumerBaba | Roblox developer portfolio</title>
-<meta name="description" content="Models, bosses, clan armor, maps, scripting, interface and thumbnails for Roblox games.">
+<meta name="description" content="Live games, models, realistic cars, clan armor, maps, scripting, interface and thumbnails for Roblox.">
 <meta property="og:title" content="TumerBaba | Roblox developer portfolio">
-<meta property="og:description" content="Models, bosses, clan armor, maps, scripting, interface and thumbnails for Roblox games.">
-<meta property="og:image" content="https://remut62.github.io/portfolio/img/hero.jpg">
+<meta property="og:description" content="Live games, models, realistic cars, clan armor, maps, scripting, interface and thumbnails for Roblox.">
+<meta property="og:image" content="https://remut62.github.io/portfolio/img/hero2.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="claude:search" content="A Roblox developer portfolio: clan helmets and weapons, a realistic knight boss, game bosses, characters, a palace and village map, a Japanese council hall, buildings, vehicles, items, scripting work with a race roll system and a code sample, HUD and icon design, thumbnails and game icons. Visitors jump by specialty and click a picture to enlarge it. Dark plum page with blush pink bands. Also: artist showcase, scripter portfolio, map builder, GFX and UI gallery.">
+<meta name="claude:search" content="A Roblox developer portfolio: clan helmets and weapons, a realistic knight boss, game bosses, characters, a palace and village map, a Japanese council hall, buildings, vehicles, items, scripting work with a roll system and a code sample, HUD and icon design, thumbnails and game icons. Visitors jump by specialty and click a picture to enlarge it. Dark plum page with blush pink bands. Also: artist showcase, scripter portfolio, map builder, GFX and UI gallery.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700&family=Instrument+Sans:wght@400;500;600&display=swap">
 <style>
@@ -38,11 +38,11 @@ header button.im{border-radius:0;aspect-ratio:auto}
 button.im img{transition:transform .5s}button.im:hover img{transform:scale(1.025)}
 .cap{display:flex;flex-wrap:wrap;gap:4px 28px;justify-content:space-between;align-items:baseline;margin-top:14px}
 .cap p{font-size:16px;opacity:.9}.cap b{font-weight:600;font-variant-numeric:tabular-nums}
-.tm{font-size:14.5px!important;font-weight:600;margin-top:3px}.cap>div{flex:1 1 340px}
+.play{display:inline-flex;align-items:center;min-height:44px;margin-top:12px;padding:0 18px;border-radius:99px;background:var(--blush);color:var(--ink);font-weight:600;font-size:15px;text-decoration:none}.play:hover{background:var(--pink)}.tm{font-size:14.5px!important;font-weight:600;margin-top:3px}.cap>div{flex:1 1 340px}
 .g.k3{grid-template-columns:repeat(3,minmax(0,1fr))}.g.k3 button:first-child:nth-last-child(odd){grid-column:auto}.g.k3 button:first-child:nth-last-child(3n+1){grid-column:1/-1}.g.k3 button:first-child:nth-last-child(3n+2){grid-column:span 2;aspect-ratio:auto}
 .sys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 36px;margin-top:clamp(32px,4vw,56px)}.sys h3{font-size:19px;margin-bottom:6px}.sys p{font-size:16px}
 .code{margin-top:clamp(32px,4vw,56px)}.code p{margin:6px 0 14px}pre{margin:0;background:var(--deep);color:#f3dfe4;padding:22px;border-radius:6px;overflow-x:auto;font:14px/1.6 ui-monospace,"Cascadia Code",Consolas,monospace;tab-size:4}pre i{color:#a98d9b;font-style:normal}pre b{color:var(--pink);font-weight:400}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,48px) 24px}.two .set{margin:0}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,48px) 24px}.two .set{margin:0}.tri{grid-template-columns:repeat(3,minmax(0,1fr))}
 .end{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
 .end h3{margin-bottom:8px}
 footer{background:var(--deep)}footer h2{margin-bottom:14px}
@@ -53,39 +53,55 @@ dialog button{position:fixed;height:48px;min-width:48px;padding:0 18px;border:0;
 @media(max-width:760px){.g.k3{grid-template-columns:repeat(2,minmax(0,1fr))}.g.k3 button:first-child:nth-last-child(n){grid-column:auto;aspect-ratio:16/9}.g.k3 button:first-child:nth-last-child(odd){grid-column:1/-1}header .txt,.top,.two,.end,.sys{grid-template-columns:minmax(0,1fr)}header .pic{aspect-ratio:4/3}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
-<header><div class="pic"><button class="im" data-i="hero" aria-label="Enlarge khan at sunset"><img src="img/hero.jpg" alt="An armored khan with a red cloak looks over a village at sunset"></button></div>
-<div class="band txt" style="padding-bottom:clamp(26px,3.5vw,48px);padding-top:clamp(26px,3.5vw,48px)"><h1>TumerBaba</h1><div><p>I build Roblox games: models, maps, scripts, interface and thumbnails. Pick what you need:</p>
-<nav aria-label="Work by type"><a href="#clanning">Clanning</a><a href="#bosses">Bosses</a><a href="#maps">Map design</a><a href="#scripting">Scripting</a><a href="#interface">Interface</a><a href="#gfx">GFX</a><a href="#characters">Characters</a><a href="#buildings">Buildings</a><a href="#vehicles">Vehicles</a><a href="#items">Items</a><a href="#avatar">Avatar</a><a href="#machines">Machines</a><a href="#outdoor">Props</a></nav></div></div></header>
+<header><div class="pic"><button class="im" data-i="hero2" aria-label="Enlarge the dread knight"><img src="img/hero2.jpg" alt="A horned knight in dark armor with a glowing greatsword"></button></div>
+<div class="band txt" style="padding-bottom:clamp(26px,3.5vw,48px);padding-top:clamp(26px,3.5vw,48px)"><h1>TumerBaba</h1><div><p>I build Roblox games: models, maps, scripts, interface and thumbnails. Live games I worked on have over 980,000 visits together. Pick what you need:</p>
+<nav aria-label="Work by type"><a href="#about">About me</a><a href="#games">Games</a><a href="#clanning">Clanning</a><a href="#bosses">Bosses</a><a href="#maps">Map design</a><a href="#scripting">Scripting</a><a href="#interface">Interface</a><a href="#gfx">GFX</a><a href="#characters">Characters</a><a href="#buildings">Buildings</a><a href="#vehicles">Vehicles</a><a href="#items">Items</a><a href="#avatar">Avatar</a><a href="#machines">Machines</a><a href="#outdoor">Props</a></nav></div></div></header>
 <main id="m"></main>
 <footer class="band"><div class="in"><h2>Need something like this?</h2><p style="font-size:19px">Message me on Discord if I sent you this link there, or find me on Roblox as TumerBaba. Tell me what you need, the style and your budget. I take Robux.</p></div></footer>
 <dialog id="d" aria-label="Enlarged picture"><img id="di" alt=""><button id="x">Close</button><button id="p">Previous</button><button id="n">Next</button></dialog>
 <script>{
 const S=[
-["clanning","Clanning","Helmets, armor and weapons with real weight, wear and metal.",1,[
+["games","Games I worked on","Team games you can play right now. The pictures are their own store art.",0,[
+ ["Knockout An Animal","Punch wild animals, carry them home before they wake up and train to hit harder.","510,000+ visits",["knock4","knock0","knock2"],"","https://www.roblox.com/games/136057253529006/Knockout-An-Animal"],
+ ["Break Walls For Eggs","Get strong, break walls into new zones and run home with stolen eggs.","310,000+ visits",["walls0","walls1","walls2"],"","https://www.roblox.com/games/103010705826886/Break-Walls-For-Eggs"],
+ ["Yoink An Egg","Throw stretchy arms across a valley to grab eggs, then hatch animals.","150,000+ visits",["yoink1","yoink2","yoink3"],"","https://www.roblox.com/games/121797577358742/Yoink-An-Egg"]]],
+["clanning","Clanning","Helmets, armor, weapons, council halls and full maps for clans and groups.",0,[
  ["Khan helmet and armor","Riveted steel bowl, gold trim, layered neck guard and a red plume over patterned armor.","Realistic, textured",["han_three","han_close","han_back"],"From my own game, Crimean Khanate."],
  ["Samurai kabuto","Ridged bowl, curved horns and laced neck plates over full shoulder armor.","Realistic, textured",["sam_three","sam_front","sam_back"],"From my own game, Chūgoku."],
- ["Khanate armory","Sabers with scabbards, dagger, maces, war axe, spears, shield, bow, arrow and a matchlock musket.","68,884 triangles for all 15 pieces",["kilic1","kilic2","kilic3","gurz1","gurz2","tufek1","tufek2"],"From my own game, Crimean Khanate."]]],
+ ["Knight and lord armor","Riveted helmet, breastplate, shoulder plates, a jeweled crown, lord cape, battered shield and a broken sword.","Realistic, textured",["arm1","arm2","arm3"],"Made for my own clan, Baba Ancestry."],
+ ["Sixteen hats and helmets","Spired helmets, a masked helmet, turbans, fur hats, khan helmets and fezzes that players can pick in game.","Shown as in-game menu pictures",["heads"],"From my own game, Crimean Khanate."],
+ ["Khanate armory","Sabers with scabbards, dagger, maces, war axe, spears, shield, bow, arrow and a matchlock musket.","68,884 triangles for all 15 pieces",["kilic1","kilic2","kilic3","gurz1","gurz2","tufek1","tufek2"],"From my own game, Crimean Khanate."],
+ ["Crimean Khanate map","A walled palace, throne room, two mosques, a village with a market, nomad camp, water gardens and furnished homes.","Pictures taken inside the game",["map_avlu","map_saray","map_taht","map_divan","map_hansaray","map_cami","map_camiic","map_koy","map_carsi","map_kamp","map_konak","map_bahce","map_selale","map_kahve","map_sokak","map_gun"],"From my own game, Crimean Khanate."],
+ ["Council hall","Raised platform, painted sliding doors, paper lanterns and seating for a clan meeting.","Rendered in Blender",["salon_wide","salon_side","salon_low"],"From my own game, Chūgoku. The door painting is a classic by Sesshu."],
+ ["Khanate HUD","Portrait, health, time of day, area titles, name tags, hotbar and an emote menu with shortcuts.","In use in the game",["hud1","hud2","hud3","kit"],"From my own game, Crimean Khanate."],
+ ["Thumbnails and icons","Posed, lit and rendered in Blender, with the logo and final color work on top.","1920 by 1080 and 1024 by 1024",["gfx2","gfx3","clan_icons"],"From my own games, Crimean Khanate and Chūgoku."]]],
 ["bosses","Bosses","From a realistic knight to a very angry duck.",0,[
  ["Dread knight","Horned helmet, spiked shoulders, layered plates, torn cloak and a rune greatsword.","109,460 triangles in 45 parts, each under 20,000",["sov1","sov2","sov3"]],
  ["Seven toilet bosses","Plunger golem, sewer crocodile, duck, toilet mimic, paper mummy, clog blob and fly. All rigged.","24,453 triangles for all 7",["boss1","s_PlungerGolem","s_SewerCroc","s_DuckMenace","s_ToiletMimic","s_PaperMummy","s_ClogBlob","s_BuzzFly","boss3"],"From a team game I work on. I made these models."]]],
-["maps","Map design","Full places to explore, with their own lighting, sky and interiors.",1,[
- ["Crimean Khanate","A walled palace, throne room, two mosques, a village with a market, nomad camp, water gardens and furnished homes.","Pictures taken inside the game",["map_avlu","map_saray","map_taht","map_divan","map_hansaray","map_cami","map_camiic","map_koy","map_carsi","map_kamp","map_konak","map_bahce","map_selale","map_kahve","map_sokak","map_gun"],"From my own game, Crimean Khanate."],
- ["Council hall","Raised platform, painted sliding doors, paper lanterns and seating for a clan meeting.","Rendered in Blender",["salon_wide","salon_side","salon_low"],"From my own game, Chūgoku. The door painting is a classic by Sesshu."],
+["maps","Map design","Places to run around in, from a floating island to a city street.",0,[
+ ["Poop RNG islands","Floating plots, a market plaza, a pack stage and a rainbow slide between them, all in one candy colored style.","Pictures taken inside the game",["pm7","pm1","pm2","pm5","pm4","pmx0","pm6"],"From a team game I work on, built together with teammates."],
  ["Low poly study map","Lake, waterfall, giant tree with a swing, castle ruin and study spots.","70,730 triangles, about 437 by 459 studs",["ders1","ders3","ders4"]],
  ["City race track","Both ends line up, so the section can repeat. Train bridge, construction site and jump ramp.","48,924 triangles, 320 studs long",["pist1","pist2","pist3"]]]],
-["scripting","Scripting","Rolls, saving, riding, doors, bosses and trading, written in Luau.",0,[
- ["Race system","Players roll 11 races in 6 rarities, keep them in 4 slots and get their own look and perks. With pity, auto roll and a private roll room.","Luau, server and client",["race1","race2"],"From a team game I work on. I wrote most of this system. Odds and prices are blurred."]]],
-["interface","Interface","Menus and icons that belong to the game world.",1,[
- ["Khanate HUD","Portrait, health, time of day, area titles, name tags, hotbar and an emote menu with shortcuts.","In use in the game",["hud1","hud2","hud3","kit"],"From my own game, Crimean Khanate."]]],
-["gfx","GFX","Thumbnails, icons and logos made from the game's own models.",0,[
- ["Thumbnails and icons","Posed, lit and rendered in Blender, with the logo and final color work on top.","1920 by 1080 and 1024 by 1024",["gfx1","gfx2","gfx3","gfx4"],"From my own games, Crimean Khanate and Chūgoku."]]],
+["scripting","Scripting","Rolls, saving, quests, bosses and trading, written in Luau.",0,[
+ ["Auto roll and quests","Players choose which rarities stop the roll, and get daily and weekly quests with rewards to claim.","Luau, server and client",["pg_12a","pg_12b"],"From Poop RNG, a team game I work on, built together with teammates."]]],
+["interface","Interface","Menus for every kind of game, from loud simulators to quiet horror. I was a GUI maker before AI tools were common.",0,[
+ ["Cash grab and simulator","A shop with a starter pack, a prize wheel with visible odds, and a busy steal-and-earn HUD.","Shop, spin wheel, HUD",["gui1","gui2","gui3"],"Concept screens made for this portfolio."],
+ ["Horror, RPG and shooter","A main menu that stays quiet, an inventory with item details, and a match HUD you can read mid fight.","Menu, inventory, HUD",["gui5","gui4","gui6"],"Concept screens made for this portfolio."],
+ ["Garage, cafe and season pass","Car tuning with live stats, cooking orders with timers, and a two row reward track.","Three full screens",["gui7","gui8","gui9"],"Concept screens made for this portfolio."],
+ ["Poop RNG menus","Shop, index, daily rewards, VIP, quests and offline earnings in a pixel style.","In use in the game",["pg_02c","pg_05a","pg_07c","pg_06d","pg_02b","pg_07b"],"From a team game I work on. I made most of the interface."]]],
+["gfx","GFX","Thumbnails and icons built to stand out in a crowded games page.",0,[
+ ["Thumbnails","Big faces, one clear threat and a few words you can read at phone size. Posed and rendered in Blender.","1920 by 1080",["th1","th3","th2","th4","th5","th6"],"Concept art made for this portfolio."],
+ ["Game icons","Eight icons with thick outlines and strong colors, so they still read when small.","Square, any size",["th7"],"Concept art made for this portfolio."],
+ ["Poop RNG thumbnail","Logo and mascot art for the game page.","1920 by 1080",["plop_thumb"],"From a team game I work on."]]],
 ["characters","Characters and creatures","Big silhouettes and readable faces, light enough to fill a whole game with.",1,[
  ["Character lineup","Thirteen characters, each with its own hat, props and expression. All rigged.","35,795 triangles for all 13",["kar1","kar2","kar3"],2],
  ["Porcelain dragon","A rigged dragon with wide wings and a blue tile pattern.","2,970 triangles",["ejder1","ejder2"],1]]],
 ["buildings","Buildings and interiors","Places players want to walk into, with matching pieces inside and out.",0,[
  ["Corner bakery","Two floors, stocked display windows, flower boxes, cafe seating and a cupcake on the roof.","70,922 triangles, 76 parts",["firin1","firin2","firin3"]],
  ["Boutique lobby","Arch shelves, channel sofa, vanity, wall art, clothing rail and winner podium.","58,050 triangles, 80 parts",["lobi1","lobi2","lobi3"]]]],
-["vehicles","Vehicles","Wheels are kept separate from the body, and the hover car has its own door parts.",1,[
+["vehicles","Vehicles","Realistic and stylized cars, with the wheels separate from the body.",0,[
+ ["Nineties sport coupe","Twin headlights, panel gaps, badges, wipers and twin spoke rims.","77,948 triangles in 53 parts, each under 20,000",["spo_a","spo_b","spo_c","spo_d"]],
+ ["Offroader","Roof rack with bags, light bar, snorkel, bull bar, spare wheel and chunky tires.","86,928 triangles in 54 parts, each under 20,000",["off_a","off_b","off_c","off_d"]],
  ["Car pack","Sports coupe, pickup with light bar, and an ice cream van with a serving hatch.","39,428 triangles for all 3",["araba1","araba2","araba4","araba3"]],
  ["Hover car","Doors that swing up, two seats, dashboard and four thruster pods. No textures needed.","17,428 triangles, 61 parts",["av1","av2","av3"]]]],
 ["items","Items and weapons","Shapes that still read when they are tiny on screen.",0,[
@@ -98,44 +114,56 @@ const S=[
 ["machines","Machines and map pieces","The things players gather around and tap on.",0,[
  ["Game machines","Fuse machine, sky machine, mutation machine and a golden throne.","20,145 triangles for all 4",["mak1","mak2","mak3"],1],
  ["Town square","Entrance gate, fountain, market stand, hot air balloon, lamp posts, bench and planters.","22,540 triangles for 8 models",["dun1","dun2","dun3"],1]]],
-["outdoor","Realistic props","Textured wood and metal, with the bolts, ropes and joints modeled.",1,[
+["outdoor","Realistic props","Worn paint, metal, wood and stone, with the bolts, hoses and joints modeled.",0,[
+ ["Street and gas station set","Fuel pump, vending machine, fire hydrant, dumpster, oil drums, road barrier and cones.","45,100 triangles for the set",["str_b","str_a","str_c","str_d"]],
+ ["Throne room set","Carved throne, fire bowls, wall torches, spear and a battered shield.","14,444 to 39,124 triangles each",["tah1","tah2","tah3"],"Made for my own clan, Baba Ancestry."],
  ["Wooden playground","Balance beam, rope bridge, rings and stepping logs.","25,498 triangles",["park1","park2","park3"]],
  ["Security gates","Double gate, sliding gate and keypad gate. All of them open.","23,244 triangles for all 3",["kapi1","kapi2","kapi3"]],
  ["Street lamp","LED head and bolted base.","4,516 triangles",["lamba1","lamba2","lamba3"]],
  ["Park bench","Curved seat made of thin wooden slats.","7,332 triangles",["bank1","bank2","bank3"]]]]];
-const SYS=`<div class="sys"><div><h3>Riding and archery</h3><p>Horses with their own camera, and a bow you can aim and fire from the saddle.</p></div><div><h3>Day and night</h3><p>Shared server time that drives the sky, lamps, sounds and the clock on screen.</p></div><div><h3>Clan tools</h3><p>Group rank doors, staff panel, weapon giving for one life or for good, and a council table map.</p></div><div><h3>Boss fights and events</h3><p>Shared bosses, server luck, lucky blocks and mutation rain, built with teammates for a team game.</p></div><div><h3>Trading and progress</h3><p>Player trading, gifts, daily rewards, playtime rewards and rebirths, built with teammates for a team game.</p></div><div><h3>Safe saving</h3><p>Versioned player data, so an update does not wipe what players earned.</p></div></div><div class="code"><h3>Code sample</h3><p>From the door system in Crimean Khanate, shortened, with names in English. A door never closes on a player or a rider coming in fast.</p><pre tabindex="0"><i>-- Is someone moving fast enough to be inside the doorway before it closes?</i>
-<b>local function</b> incoming(blocker: BasePart): boolean
-	<b>local</b> half = blocker.Size / 2 + Vector3.new(1, 3, 1.5)
-	<b>for</b> _, player <b>in</b> Players:GetPlayers() <b>do</b>
-		<b>local</b> root = player.Character <b>and</b> player.Character:FindFirstChild("HumanoidRootPart") :: BasePart?
-		<b>if</b> root <b>then</b>
-			<b>for</b> t = 0.1, 0.4, 0.1 <b>do</b>
-				<b>local</b> p = blocker.CFrame:PointToObjectSpace(root.Position + root.AssemblyLinearVelocity * t)
-				<b>if</b> math.abs(p.X) &lt; half.X <b>and</b> math.abs(p.Y) &lt; half.Y <b>and</b> math.abs(p.Z) &lt; half.Z <b>then</b>
-					<b>return true</b>
-				<b>end</b>
+const SYS=`<div class="sys"><div><h3>Index and offline pay</h3><p>A collection book with rewards, and coins that add up while players are away, built with teammates for a team game.</p></div><div><h3>Day and night</h3><p>Shared server time that drives the sky, lamps, sounds and the clock on screen.</p></div><div><h3>Clan tools</h3><p>Group rank doors, staff panel, weapon giving for one life or for good, and a council table map.</p></div><div><h3>Boss fights and events</h3><p>Shared bosses, server luck, lucky blocks and mutation rain, built with teammates for a team game.</p></div><div><h3>Trading and progress</h3><p>Player trading, gifts, daily rewards, playtime rewards and rebirths, built with teammates for a team game.</p></div><div><h3>Safe saving</h3><p>Versioned player data, so an update does not wipe what players earned.</p></div></div><div class="code"><h3>Code sample</h3><p>A roll with a pity system, written as a short example. Runs on the server, so players cannot change their odds.</p><pre tabindex="0"><i>-- Weighted roll. The rarest rule that is due sets the lowest tier you can get.</i>
+<b>local</b> PITY = {
+	{ tier = 5, every = 80 },
+	{ tier = 3, every = 20 },
+}
+
+<b>local</b> <b>function</b> roll(pool: { Entry }, misses: { [number]: number }, rng: Random): Entry
+	<b>local</b> lowest = 1
+	<b>for</b> _, rule <b>in</b> PITY <b>do</b>
+		<b>if</b> (misses[rule.tier] <b>or</b> 0) + 1 >= rule.every <b>then</b>
+			lowest = rule.tier
+			<b>break</b>
+		<b>end</b>
+	<b>end</b>
+
+	<b>local</b> total = 0
+	<b>for</b> _, entry <b>in</b> pool <b>do</b>
+		<b>if</b> entry.tier >= lowest <b>then</b>
+			total += entry.weight
+		<b>end</b>
+	<b>end</b>
+
+	<b>local</b> pick = rng:NextNumber() * total
+	<b>local</b> won: Entry
+	<b>for</b> _, entry <b>in</b> pool <b>do</b>
+		<b>if</b> entry.tier >= lowest <b>then</b>
+			won = entry
+			pick -= entry.weight
+			<b>if</b> pick &lt; 0 <b>then</b>
+				<b>break</b>
 			<b>end</b>
 		<b>end</b>
 	<b>end</b>
-	<b>return false</b>
-<b>end</b>
 
-<b>local function</b> close(door: Door): boolean
-	<b>if</b> occupied(door.blocker, Vector3.new(0, 0, 1)) <b>or</b> incoming(door.blocker) <b>then</b>
-		<b>return false</b>
+	<b>for</b> _, rule <b>in</b> PITY <b>do</b>
+		misses[rule.tier] = <b>if</b> won.tier >= rule.tier <b>then</b> 0 <b>else</b> (misses[rule.tier] <b>or</b> 0) + 1
 	<b>end</b>
-	door.order += 1
-	setSolid(door.blocker, <b>true</b>)
-	<b>for</b> _, leaf <b>in</b> door.leaves <b>do</b>
-		setSolid(leaf, <b>false</b>)
-	<b>end</b>
-	door.model:SetAttribute("Open", <b>false</b>)
-	refreshPrompt(door)
-	<b>return true</b>
+	<b>return</b> won
 <b>end</b></pre></div>`;
-const alt={},order=["hero"];alt.hero="Khan at sunset";
-const set=([t,d,n,im,team])=>`<article class="set"><div class="g${im.length>4?" k3":""}">${im.map((k,i)=>{alt[k]=t+", picture "+(i+1);order.push(k);return `<button class="im" data-i="${k}" aria-label="Enlarge ${alt[k]}"><img src="img/${k}.jpg" alt="${alt[k]}" loading="lazy"></button>`}).join("")}</div><div class="cap"><div><h3>${t}</h3><p>${d}</p>${team?`<p class="tm">${team==2?"From a team game I work on. The base body is shared with a teammate.":team==1?"From team games I work on. I made these models.":team}</p>`:""}</div><p><b>${n}</b></p></div></article>`;
-document.getElementById("m").innerHTML=S.map(([id,t,d,b,a])=>`<section class="band ${b?"blush":""}" id="${id}"><div class="in"><div class="top"><h2>${t}</h2><p>${d}</p></div>${id=="outdoor"?`<div class="two">${a.map(set).join("")}</div>`:a.map(set).join("")}${id=="scripting"?SYS:""}</div></section>`).join("")+`<section class="band blush"><div class="in end"><div><h3>What you get</h3><p>Models come as FBX and GLB in named parts, with the Blender file. Scripts come as Luau you can edit.</p></div><div><h3>How we work</h3><p>I send pictures while I build, so you can ask for changes to shape, color or size before it is finished.</p></div><div><h3>How it is made</h3><p>Built in Blender and Roblox Studio with AI-assisted scripts. Pictures are renders of the actual models or shots from the games.</p></div></div></section>`;
+const alt={},order=["hero2"];alt.hero2="Dread knight";
+const set=([t,d,n,im,team,url])=>`<article class="set"><div class="g${im.length>4?" k3":""}">${im.map((k,i)=>{alt[k]=t+", picture "+(i+1);order.push(k);return `<button class="im" data-i="${k}" aria-label="Enlarge ${alt[k]}"><img src="img/${k}.jpg" alt="${alt[k]}" loading="lazy"></button>`}).join("")}</div><div class="cap"><div><h3>${t}</h3><p>${d}</p>${team?`<p class="tm">${team==2?"From a team game I work on. The base body is shared with a teammate.":team==1?"From team games I work on. I made these models.":team}</p>`:""}${url?`<a class="play" href="${url}" target="_blank" rel="noopener" aria-label="Play ${t} on Roblox">Play on Roblox</a>`:""}</div><p><b>${n}</b></p></div></article>`;
+const ABOUT=`<section class="band blush" id="about"><div class="in"><div class="top"><h2>About me</h2><p>I have been working in Roblox Studio for 3 to 4 years, and I have been playing Roblox for far longer than that.</p></div><div class="end"><div><h3>A player first</h3><p>I know what makes people stay in a game and what makes them leave, because I have been on that side for years.</p></div><div><h3>Full of ideas</h3><p>If you only have half a concept, I can help with the loop, the rewards and what to build first.</p></div><div><h3>GUI maker from the start</h3><p>I was making game interfaces before AI tools were common, so I know why a menu works and not only how it looks.</p></div></div></div></section>`;
+document.getElementById("m").innerHTML=ABOUT+S.map(([id,t,d,b,a],q)=>`<section class="band ${q%2?"blush":""}" id="${id}"><div class="in"><div class="top"><h2>${t}</h2><p>${d}</p></div>${id=="outdoor"||id=="games"?`<div class="two${id=="games"?" tri":""}">${a.map(set).join("")}</div>`:a.map(set).join("")}${id=="scripting"?SYS:""}</div></section>`).join("")+`<section class="band"><div class="in end"><div><h3>What you get</h3><p>Models come as FBX and GLB in named parts, with the Blender file. Scripts come as Luau you can edit.</p></div><div><h3>How we work</h3><p>I send pictures while I build, so you can ask for changes to shape, color or size before it is finished.</p></div><div><h3>How it is made</h3><p>Built in Blender and Roblox Studio with AI-assisted scripts. Pictures are renders of the actual models or shots from the games.</p></div></div></section>`;
 const d=document.getElementById("d"),di=document.getElementById("di");let c=0;
 const show=i=>{c=(i+order.length)%order.length;di.src=`img/${order[c]}.jpg`;di.alt=alt[order[c]]};
 document.addEventListener("click",e=>{const b=e.target.closest("button.im");if(b){show(order.indexOf(b.dataset.i));d.showModal()}});
